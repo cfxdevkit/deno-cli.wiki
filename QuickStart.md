@@ -52,8 +52,8 @@ Now you can start the node with your personal mnemonic. The first 10 accounts fo
 docker run --rm -it -v devkit-keystore:/home/ubuntu cfxdevkit/devkit-cli:latest
 ```
 
----
-
 With these steps, your Conflux node is ready to use with a custom mnemonic and keystore!
+
+---
 
 In the [Commands](https://github.com/cfxdevkit/deno-cli/wiki/Commands) page you can find the available parameters and their description 
